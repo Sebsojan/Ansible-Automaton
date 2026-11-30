@@ -32,11 +32,14 @@ AnsibleLab/
 │       ├── handlers/main.yml
 │       ├── tasks/main.yml
 │       └── templates/index.html.j2
-└── site.yml
-Ansible Roles
+```
+
+## Ansible Roles
 - Common: Performs basic system configuration.
 - Users: Manages user accounts on the managed nodes.
 - Nginx: Installs and configures Nginx and deploys a custom website.
+
+
 Implementation
 1. Provisioned Azure infrastructure using Terraform.
 2. Configured SSH key-based authentication.
@@ -57,4 +60,5 @@ Security
 Author
 Sebastian Sojan
 
-Cloud and DevOps Projects
+
+
