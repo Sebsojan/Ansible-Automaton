@@ -2,12 +2,31 @@
 *.pem
 *.key
 ansible_lab_key
+id_rsa
+id_ed25519
 
 # Terraform files
 .terraform/
 *.tfstate
 *.tfstate.*
 terraform.tfvars
+crash.log
+
+# Python
+__pycache__/
+*.pyc# SSH private keys
+*.pem
+*.key
+ansible_lab_key
+id_rsa
+id_ed25519
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+crash.log
 
 # Python
 __pycache__/
