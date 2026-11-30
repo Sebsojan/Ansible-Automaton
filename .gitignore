@@ -1,0 +1,14 @@
+# SSH private keys
+*.pem
+*.key
+ansible_lab_key
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,10 @@
+---
+- name: Create devops user
+  user:
+    name: devops
+    comment: DevOps Administrator
+    shell: /bin/bash
+    groups: sudo
+    append: yes
+    create_home: yes
+    state: present

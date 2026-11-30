@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ansible Automation Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #eef2f7;
+            padding-top: 100px;
+        }
+        h1 {
+            color: #1565c0;
+        }
+        .box {
+            background: white;
+            padding: 40px;
+            margin: auto;
+            width: 60%;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Welcome to Ansible Automation!</h1>
+        <h2>Server: {{ inventory_hostname }}</h2>
+        <p>Deployed automatically using Ansible.</p>
+        <p>Infrastructure: Microsoft Azure</p>
+        <p>Web Server: Nginx</p>
+    </div>
+</body>
+</html>
