@@ -5,28 +5,19 @@ ansible_lab_key
 id_rsa
 id_ed25519
 
-# Terraform files
+# Terraform
 .terraform/
 *.tfstate
 *.tfstate.*
-terraform.tfvars
+*.tfvars
+*.tfvars.json
 crash.log
-
-# Python
-__pycache__/
-*.pyc# SSH private keys
-*.pem
-*.key
-ansible_lab_key
-id_rsa
-id_ed25519
-
-# Terraform files
-.terraform/
-*.tfstate
-*.tfstate.*
-terraform.tfvars
-crash.log
+crash.*.log
+*.plan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
 
 # Python
 __pycache__/
