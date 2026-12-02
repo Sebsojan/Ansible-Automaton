@@ -49,15 +49,28 @@ Implementation
 6. Deployed custom websites using Nginx.
 7. Verified idempotency by running the playbook again.
 8. Destroyed the Azure resources after completing the lab.
-Idempotency
-The Ansible playbook was executed a second time.
+   
+## Idempotency Verification
+
+After successfully configuring both Azure Ubuntu virtual machines, the Ansible playbook was executed a second time to verify idempotency.
+
+The second execution reported:
+
+- `changed=0` on both managed nodes.
+- No unnecessary configuration changes.
+- Both servers remained in the desired state.
+
+This confirms that the Ansible playbook is idempotent and can be safely executed repeatedly without making unnecessary changes when the desired configuration is already achieved.
 
 The second execution reported changed=0 on both managed nodes, confirming that the configuration was already in the desired state.
 Security
 - SSH key-based authentication was used.
 - Private keys and Terraform state files are excluded from version control.
 - Azure resources were destroyed after testing.
+  
 Author
+
+
 Sebastian Sojan
 
 
